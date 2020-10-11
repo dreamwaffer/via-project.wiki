@@ -21,5 +21,5 @@ A very simple SPA application for showing places for diving. These places are us
 - MongoDB - database
 
 ## Links
-[Development Tracking]() can be found here
+[Development Tracking](https://github.com/dreamwaffer/via-project/wiki/Development-Tracking) can be found here  
 [Running app]() to be deployed!
