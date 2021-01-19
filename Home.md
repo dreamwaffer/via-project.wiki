@@ -11,15 +11,27 @@ A very simple SPA application for showing places for diving. These places are us
 ## Used APIs
 
 - [Weather API](https://openweathermap.org/api) to get information about weather at locations of JumPoint
-- [Mapy.cz API](https://api.mapy.cz/) to show the JumPoints on the map
-- Custom API with [MongoDB](https://www.mongodb.com/) to add a new JumPoint
+- [Leaflet API](https://leafletjs.com/) to show the JumPoints on the map. I used [reactJS library](https://react-leaflet.js.org/)
+- Custom API with [PostgreSQL](https://www.postgresql.org/) to add a new JumPoint
 
 ## Used Technologies
 
-- React.js - frontend
-- Python - backend
-- MongoDB - database
+- ReactJS - frontend
+- Java Spring - backend
+- PostgreSQL - database
 
 ## Links
-[Development Tracking](https://github.com/dreamwaffer/via-project/wiki/Development-Tracking) can be found here  
-[Running app]() to be deployed!
+
+[Development Tracking](https://github.com/dreamwaffer/via-project/wiki/Development-Tracking)
+[Running App](dreamwaffer.github.io/via-project/)
+[Backend Documentation](https://jumpoints.herokuapp.com/swagger-ui/index.html)
+
+## Description
+
+The Jumpoints app allows users to share their favorite places for diving. These places (JumPoints) are usually only known locally, and this application could make it easier to find these places. The application contains only basic CRUD operations, ie:
+- add a new place
+- display all places
+- update place
+- Delete a place
+
+The application is represented by a map on which all added JumPoints are drawn. Forms (add, edit) are rendered using [Bootstrap] (https://react-bootstrap.github.io). We can also view a list of all places, sorted by browsing history on the map.
