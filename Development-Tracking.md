@@ -12,7 +12,7 @@
 
 ## Week 6
 * Empty deployment done
-* BackEnd is running on [Heroku](https://jumpoints.herokuapp.com)
+* BackEnd is running on [Heroku](https://jumpoints.herokuapp.com/swagger-ui/index.html)
 * FrontEnd is on [Github Pages](https://dreamwaffer.github.io/via-project/)
 
 ## Week 7
