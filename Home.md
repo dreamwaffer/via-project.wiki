@@ -34,4 +34,4 @@ The Jumpoints app allows users to share their favorite places for diving. These 
 - update place
 - Delete a place
 
-The application is represented by a map on which all added JumPoints are drawn. Forms (add, edit) are rendered using [Bootstrap] (https://react-bootstrap.github.io). We can also view a list of all places, sorted by browsing history on the map.
+The application is represented by a map on which all added JumPoints are drawn. Forms (add, edit) are rendered using [Bootstrap](https://react-bootstrap.github.io). We can also view a list of all places, sorted by browsing history on the map.
